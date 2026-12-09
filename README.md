@@ -73,3 +73,11 @@ src/
 ## Where your data lives
 
 Everything — history, bookmarks, settings, profiles, the cached blocklists — is stored locally in `~/Library/Application Support/Gushu Browser/` (macOS; `%APPDATA%\Gushu Browser` on Windows, `~/.config/Gushu Browser` on Linux). Nothing is sent anywhere except the page requests a normal browser makes, the periodic blocklist refresh (from easylist.to / the public hosts-list source), and live search suggestions (skipped entirely in Private windows).
+
+## Security
+
+Found a security or privacy issue? Please report it privately. See [SECURITY.md](./SECURITY.md).
+
+## License
+
+[MIT](./LICENSE)

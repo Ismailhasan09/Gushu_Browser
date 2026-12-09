@@ -9,6 +9,7 @@
     "name": "Ismail Hasan",
     "email": "Ismailhasan09@users.noreply.github.com"
   },
+  "license": "MIT",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --mac --win --linux",
